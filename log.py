@@ -3,7 +3,7 @@ import requests
 import threading
 import webbrowser
 
-WEBHOOK_URL = "https://discord.com/api/webhooks/1526913118591127622/RBIN3jKr3FxapvxbQnkFMmVnfkg524cMmHDJve_4ip8iDnM-fRqJFXmV8LtX_HGiCmku"
+WEBHOOK_URL = "replace_with_link"
 
 GUNS_LINK = "https://guns.lol/hf6s"
 
